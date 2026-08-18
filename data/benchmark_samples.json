@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generated_by": "Bhoomi Drishti Pro Benchmark Engine",
+    "satellite": "Sentinel-1 C-SAR (ESA Copernicus)",
+    "regions": ["Yamuna Floodplain, Delhi", "Bellandur Lake, Bengaluru"],
+    "note": "Pre-cached high-resolution radar benchmarks for zero-latency demo mode"
+  },
+  "regions": {
+    "Yamuna Floodplain, Delhi": {
+      "bbox": [77.19, 28.62, 77.28, 28.70],
+      "center": [28.66, 77.235],
+      "zoom": 13,
+      "pre_date": ["2023-01-01", "2023-03-31"],
+      "post_date": ["2023-10-01", "2023-12-31"],
+      "description": "Active floodplain encroachment zone along Yamuna river",
+      "risk_tier": "CRITICAL",
+      "area_ha": 1240,
+      "district": "East Delhi",
+      "name": "Yamuna Floodplain, Delhi"
+    },
+    "Bellandur Lake, Bengaluru": {
+      "bbox": [77.65, 12.91, 77.73, 12.97],
+      "center": [12.94, 77.69],
+      "zoom": 13,
+      "pre_date": ["2023-01-01", "2023-03-31"],
+      "post_date": ["2023-10-01", "2023-12-31"],
+      "description": "Encroachment on protected lake buffer zone",
+      "risk_tier": "HIGH",
+      "area_ha": 360,
+      "district": "Bengaluru Urban",
+      "name": "Bellandur Lake, Bengaluru"
+    }
+  }
+}

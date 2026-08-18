@@ -1,0 +1,14 @@
+streamlit>=1.35.0
+geemap>=0.30.0
+earthengine-api>=0.1.380
+folium>=0.17.0
+streamlit-folium>=0.21.0
+plotly>=5.22.0
+pandas>=2.2.0
+numpy>=1.26.0
+shapely>=2.0.0
+geopandas>=0.14.0
+fpdf2>=2.7.9
+scipy>=1.13.0
+matplotlib>=3.8.0
+branca>=0.7.0
